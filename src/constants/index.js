@@ -30,6 +30,7 @@ import {
   docker,
   nestjs,
   nextjs,
+  tamngob,
 } from '../assets';
 
 export const navLinks = [
@@ -225,6 +226,24 @@ const experiences = [
 ];
 
 const projects = [
+  {
+    name: 'Accounting System',
+    description:
+      'A website that allows users to create financial statements with a tool that can make the process of generating statements much easier.',
+    link: 'https://tamngob.com/',
+    tags: [
+      {
+        name: 'react',
+        color: 'blue-text-gradient',
+      },
+      {
+        name: 'firebase',
+        color: 'green-text-gradient',
+      },
+    ],
+    image: tamngob,
+    // source_code_link: 'https://github.com/JSD4-Orangecat/Activity_Tracking',
+  },
   {
     name: 'Activity Tracking',
     description:

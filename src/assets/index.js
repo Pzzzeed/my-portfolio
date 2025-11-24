@@ -34,6 +34,7 @@ import yarrow from './company/yarrow.png';
 import neatly from './neatly.png';
 import orange from './orange.png';
 import ticket from './ticket.png';
+import tamngob from './tamngob.png';
 
 import frontend from './frontend.png';
 import coding from './coding.png';
@@ -71,6 +72,7 @@ export {
   ticket,
   yarrow,
   angular,
+  tamngob,
   docker,
   nestjs,
   nextjs,
