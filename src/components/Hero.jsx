@@ -168,7 +168,7 @@ const Hero = () => {
           </div>
           <Button className="hover:bg-[#764AF1]">
             <a
-              href="https://drive.google.com/file/d/1MAul04JuVq31FkiferNacH1fd-pVtmJM/view?usp=sharing"
+              href="https://drive.google.com/file/d/1yAsxUa1D-z6fzudeTo-dusoFnA8JQ9Y_/view?usp=sharing"
               target="blank"
             >
               Resume
